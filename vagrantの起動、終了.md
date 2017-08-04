@@ -1,0 +1,13 @@
+## 作業開始時
+Vagrantfileのあるディレクトリに移動して、GitBashを開き  
+`$ vagrant up`  
+`$ vagrant ssh`  
+で仮想環境に入って作業開始  
+
+
+## 作業終了時
+仮想環境の中でターミナルを開き  
+`$ exit`  
+で仮想環境から出て、開いているGitBashで  
+`$ vagrant halt`  
+とすることでvagrantを終了させることができる  
