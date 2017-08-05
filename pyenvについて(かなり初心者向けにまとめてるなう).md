@@ -17,6 +17,5 @@ vimが苦手な人は`$ gedit .bash_profile`で出てくるエディタにコピ
 >eval "$(pyenv init -)"　　
 　　
 ## pythonのインストール
-では、bashを再起動しよう。
 
 (まだ書きかけ)
