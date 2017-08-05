@@ -9,7 +9,7 @@
 実行したらホームディレクトリ上に`.pyenv`がcloneされる。ホームディレクトリに行くには`$ cd ~/`でそこで`$ ls -a`を実行させたら確認できる。  
 `.pyenv`がなかったらもう一度コピペして実行だ！  
 
-そして何も考えずに~/bash_profileに下のコードを書き込むんだ。(詳しくはここ見て。→.bashrc, .bash_profileについて：[本当に正しい .bashrc と .bash_profile の使い分け](http://qiita.com/magicant/items/d3bb7ea1192e63fba850))  
+そして何も考えずに~/bash_profileに下のコードを書き込むんだ。(詳しくはここ見て。→[bashの設定ファイルについて](https://github.com/NAKKA-K/dw2018_server/wiki/bash%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))  
 ホームディレクトリで`$ vim .bash_profile`を実行させて、コピペしたあとは:wqで。  
 vimが苦手な人は`$ gedit .bash_profile`で出てくるエディタにコピペで。(しかしgeditは外道！！！！！)
 >export PYENV_ROOT=$HOME/.pyenv  
