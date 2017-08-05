@@ -17,6 +17,6 @@ vimが苦手な人は`$ gedit .bash_profile`で出てくるエディタにコピ
 >eval "$(pyenv init -)"　　
 　　
 ## pythonのインストール
-では、bash自体を再起動させるために`$ exit`を実行させよう。
+では、bash自体を再起動させるために`$ exit`を実行しよう。
 
 (まだ書きかけ)
