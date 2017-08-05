@@ -6,7 +6,7 @@
 ## pyenvを使えるようにしよう
 まずはgit cloneする。下のコマンドをコピペしてOK。          
 `$ git clone https://github.com/yyuu/pyenv.git ~/.pyenv`  
-実行したらホームディレクトリ上に`.pyenv`がcloneされる。ホームディレクトリに行くには`$ cd ~/`でそこで`$ ls -a`を実行させたら確認できる。  
+実行したらホームディレクトリ上に`.pyenv`がcloneされる。ホームディレクトリに行くには`$ cd ~/`を実行させ、ディレクトリを移動させてからそこで`$ ls -a`を実行させたら確認できる。  
 `.pyenv`がなかったらもう一度コピペして実行だ！  
 
 そして何も考えずに~/bash_profileに下のコードを書き込むんだ。(詳しくはここ見て。→[bashの設定ファイルについて](https://github.com/NAKKA-K/dw2018_server/wiki/bash%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))  
