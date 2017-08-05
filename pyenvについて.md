@@ -3,7 +3,6 @@
 そもそもPythonには２系と3系というものがあり、その2つには全く互換性がない。  
 デフォルトを2系にしている場合、３系を使いたくなった時にいちいちexportさせて編集するのめんどくさーいってなった時に使えるのがpyenv。  
   
-  
 ## pyenvを使えるようにしよう
 まずはgit cloneする。下のコマンドをコピペしてOK。          
 `$ git clone https://github.com/yyuu/pyenv.git ~/.pyenv`  
@@ -16,3 +15,7 @@ vimが苦手な人は`$ gedit .bash_profile`で出てくるエディタにコピ
 >export PATH=$PYENV_ROOT/bin:$PATH  
 >eval "$(pyenv init -)"　　
 　　
+## pythonのインストール
+では、bash自体を再起動させるために`$ exit`を実行させよう。
+
+(まだ書きかけ)
