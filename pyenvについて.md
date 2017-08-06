@@ -15,9 +15,9 @@
 なかったら新しく.bash_profileを生成してコピペして保存。  
 
 ```
-export PYENV_ROOT=$HOME/.pyenv  
-export PATH=$PYENV_ROOT/bin:$PATH  
-eval "$(pyenv init -)"
+　　　　export PYENV_ROOT=$HOME/.pyenv  
+　　　　export PATH=$PYENV_ROOT/bin:$PATH  
+　　　　eval "$(pyenv init -)"
 ```  
 　　
 ## pythonのインストール
