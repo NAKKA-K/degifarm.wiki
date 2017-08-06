@@ -81,5 +81,5 @@ pyenvのバージョン切り替えの前に種類について大まかに説明
 これで環境構築は終わりです。お疲れ様でした！  
 
 ## 参考にしたサイト
-・[pyenvとvirtualenvで環境構築](http://qiita.com/Kodaira_/items/feadfef9add468e3a85b)  
-・[pyenv globalで切り替わらない！](http://qiita.com/1234224576/items/11ad3509fe4b0a9a33ed)
+* [pyenvとvirtualenvで環境構築](http://qiita.com/Kodaira_/items/feadfef9add468e3a85b)  
+* [pyenv globalで切り替わらない！](http://qiita.com/1234224576/items/11ad3509fe4b0a9a33ed)
