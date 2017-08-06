@@ -31,13 +31,13 @@ pyenvのバージョン切り替えの前に種類について大まかに説明
 
 バージョン選択する際に優先度もあるので注意！  
 
-*１、pyenv shellで設定されるPYENV_VERSION環境変数。シェル上で一時的に使うときに。*   
+*1. pyenv shellで設定されるPYENV_VERSION環境変数。シェル上で一時的に使うときに。*   
  
-*２、pyenv localで設定できる、カレントディレクトリにある.python-versionファイル。カレントディレクトリ(以下も適用されちゃうよ)の設定を変えたい時に。*
+*2. pyenv localで設定できる、カレントディレクトリにある.python-versionファイル。カレントディレクトリ(以下も適用されちゃうよ)の設定を変えたい時に。*
   
-*３、pyenv global で設定できる~/.pyenv/versionファイル。デフォルトのpythonを変えたい時に。*  
+*3. pyenv global で設定できる~/.pyenv/versionファイル。デフォルトのpythonを変えたい時に。*  
 
-*４、全て該当しなければsystem(2.7.X)のpythonが適用される。*  
+*4. 全て該当しなければsystem(2.7.X)のpythonが適用される。*  
 
 **shell>local>global**という優先度になる。  
 
