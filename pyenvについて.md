@@ -6,23 +6,20 @@
 ## pyenvを使えるようにしよう
 まずはgit cloneする。下のコマンドをコピペしてOK。          
 `$ git clone https://github.com/yyuu/pyenv.git ~/.pyenv`  
-実行したらホームディレクトリ上に`.pyenv`がcloneされる。ホームディレクトリに行くには`$ cd ~/`を実行させ、ディレクトリを移動させてからそこで`$ ls -a`を実行させたら確認できる。  
-`.pyenv`がなかったらもう一度コピペして実行だ！  
 
-そして何も考えずに~/.bash_profileに下のコードを書き込むんだ。(詳しくはここ見て。→[bashの設定ファイルについて](https://github.com/NAKKA-K/dw2018_server/wiki/bash%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))  
-なかったら新しく.bash_profileを生成する。
-ホームディレクトリで`$ vim .bash_profile`を実行させて、コピペしたあとは:wqで。  
-vimが苦手な人は`$ gedit .bash_profile`で出てくるエディタにコピペで。右上に保存するボタンもあるから押したら保存できる。~~(しかしgeditは外道！！！！！)~~
+そして何も考えずに~/.bash_profileに下のコードを書き込むんだ。(詳しくはここ見て欲しい→[bashの設定ファイルについて](https://github.com/NAKKA-K/dw2018_server/wiki/bash%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))  
+なかったら新しく.bash_profileを生成してコピペして保存。
 >export PYENV_ROOT=$HOME/.pyenv  
 >export PATH=$PYENV_ROOT/bin:$PATH  
 >eval "$(pyenv init -)"　　
 　　
 ## pythonのインストール
-
-(まだ書きかけ)  
+pythonのバージョンについては今回は3.5.0をインストールする形にしよか。  
+というわけで次に書かれてるコマンドを実行させちゃってください！  
+`$ pyenv install 3.5.0`  
 
 ## pyenvのバージョン選択の種類について
-ここからは環境構築が終わっている前提での話になるので、終わってない人はスルーしてもOKです！  
+pyenvのバージョン切り替えの前に種類について大まかに説明します。
 
 バージョン選択する際に優先度もあるので注意！  
 １、pyenv shellで設定されるPYENV_VERSION環境変数。シェル上で一時的に使うときに。  
@@ -37,4 +34,21 @@ vimが苦手な人は`$ gedit .bash_profile`で出てくるエディタにコピ
 で、.python-versonの中身がsystem(2.7.X)になっていたら・・・・globalで3.5.0を設定しようとしても設定できない罠にかかるのダ！！！  
 多分私無意識にカレントディレクトリでlocal実行させて.python-versionファイル生成させちゃってたんだろなーと今になってしみじみ。  
 というわけで、もしこの罠にかかってしまったら.python-versionファイルをrmしちゃいましょう！！！  
-以上がクソ雑魚ワイがかかった罠です。
+以上がクソ雑魚ワイがかかった罠です。  
+
+## pythonのバージョンの切り替え
+種類を踏まえた上で切り替えするのは簡単！  
+今回の開発のデフォは3系なので3.5.0をglobalとして設定しちゃいましょう。  
+`$ pyenv global 3.5.0`  
+を実行するとシステム全体に適用されます！  
+もし、２系に戻したいってなった時は、  
+`$ pyenv global system`  
+で戻ります！確認法は
+`$ pyenv versions`  
+で、*のついてる方が今適用されてるpythonのバージョンということが分かります！！！  
+
+これで環境構築は終わりです。お疲れ様でした！  
+
+## 参考にしたサイト
+・　[pyenvとvirtualenvで環境構築](http://qiita.com/Kodaira_/items/feadfef9add468e3a85b)
+・　[pyenv globalで切り替わらない！](http://qiita.com/1234224576/items/11ad3509fe4b0a9a33ed)
