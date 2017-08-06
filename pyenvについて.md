@@ -7,7 +7,9 @@
 まずはgit cloneする。下のコマンドをコピペしてOK。 
 
          
-`$ git clone https://github.com/yyuu/pyenv.git ~/.pyenv`  
+```
+ $ git clone https://github.com/yyuu/pyenv.git ~/.pyenv
+```  
 
 
 
@@ -15,16 +17,18 @@
 なかったら新しく.bash_profileを生成してコピペして保存。  
 
 ```
-　　　　export PYENV_ROOT=$HOME/.pyenv  
-　　　　export PATH=$PYENV_ROOT/bin:$PATH  
-　　　　eval "$(pyenv init -)"
+ export PYENV_ROOT=$HOME/.pyenv  
+ export PATH=$PYENV_ROOT/bin:$PATH  
+ eval "$(pyenv init -)"
 ```  
 　　
 ## pythonのインストール
 pythonのバージョンについては今回は3.5.0をインストールする形にしよか。  
 というわけで次に書かれてるコマンドを実行させちゃってください！  
 
-`$ pyenv install 3.5.0`  
+```
+ $ pyenv install 3.5.0
+```
 
 ## pyenvのバージョン選択の種類について
 pyenvのバージョン切り替えの前に種類について大まかに説明します。
@@ -55,16 +59,22 @@ pyenvのバージョン切り替えの前に種類について大まかに説明
 種類を踏まえた上で切り替えするのは簡単！  
 今回の開発のデフォは3系なので3.5.0をglobalとして設定しちゃいましょう。  
 
-`$ pyenv global 3.5.0`  
+```
+ $ pyenv global 3.5.0
+```  
 
 を実行するとシステム全体に適用されます！  
 もし、２系に戻したいってなった時は、  
 
-`$ pyenv global system`  
+```
+ $ pyenv global system
+```  
 
 で戻ります！確認方法は、  
 
-`$ pyenv versions`  
+```
+ $ pyenv versions
+```  
 
 で、***のついてる方が今適用されてるpythonのバージョン**ということが分かります！！！  
 
