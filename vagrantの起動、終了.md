@@ -1,3 +1,10 @@
+## box毎の初回作業時のみ
+任意のディレクトリに移動してGitBashを開き
+
+    $ vagrant init
+
+とすると、そのディレクトリにVagrantfileが作成される。
+
 ## 作業開始時
 Vagrantfileのあるディレクトリに移動して、GitBashを開き  
 
