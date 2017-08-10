@@ -1,4 +1,4 @@
-#Django
+# Django
 ## Description
 Djangoというのはpythonを元にしたフレームワークの1つである。
 webアプリケーションを作成するにあたって、コストを下げ、質を上げることができる。
@@ -27,4 +27,5 @@ pipコマンドに関しては、'python3.4'以上からは初期で入ってい
     $ django-admin startproject プロジェクト名
 
 とすれば、プロジェクト名と同じディレクトリが作成され、プロジェクトのツリーが自動生成される。
-
+最初の構成はこんな感じだ。
+![startproject直後のツリー構造](wiki/django_start.jpg)
