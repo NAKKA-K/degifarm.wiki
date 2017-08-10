@@ -29,4 +29,4 @@ pipコマンドに関しては、'python3.4'以上からは初期で入ってい
 とすれば、プロジェクト名と同じディレクトリが作成され、プロジェクトのツリーが自動生成される。  
 最初の構成はこんな感じだ。  
 
-![startproject直後のツリー構造](wiki/django_start.JPG)
+![startproject直後のツリー構造](https://github.com/NAKKA-K/dw2018_server/wiki/images/django_start.JPG)
