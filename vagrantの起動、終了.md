@@ -1,7 +1,7 @@
 ## box毎の初回作業時のみ
 任意のディレクトリに移動してGitBashを開き
 
-    $ vagrant init 仮想マシン名 package.box
+    $ vagrant init 仮想マシン名 dw2018_server
 
 とすると、そのディレクトリにVagrantfileが作成される。
 
