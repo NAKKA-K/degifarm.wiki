@@ -75,6 +75,7 @@ dw2018dbのオーナーはdevelop17ユーザです。見たら分かりますね
 ```
 を記述してrestartするやり方です。  
 ただ、これは試しましたがダメでした。  
+~~どうやったらいいんだろうね、教えてエロい人。~~
 
 ## 参考にしたサイト
 * [PostgreSQL : インストール](https://www.server-world.info/query?os=Ubuntu_16.04&p=postgresql)
