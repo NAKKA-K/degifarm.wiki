@@ -51,32 +51,45 @@ postgresスーパーユーザを使ってDB管理するのもできるのです�
 ```
 develop17・・・開発班の番号が17だったからという単純さ・・・・。  
 ~~ネーミングセンスについては何も言わないでくれえ・・・( ;∀;)~~  
+ちなみにこのコマンド、スーパユーザとcreaterole権限をもつユーザしか扱えません。  
 
-このユーザにログインできるようにするため、パスワードも与えます。
+ubuntuのユーザも作りましょう。こいつに切り替えて作業が行えるのです。  
+まず、ubuntuの管理者ユーザであるvagrantに切り替えます。  
 ```
- psql -c "alter user develop17 with password 'develop17'"
+$ su - vagrant
 ```
+そして、ログインできたら開発用ユーザを作りましょう。  
+```
+ $ sudo adduser develop17
+```
+ちなみに、基本的にパスワードを設定するだけで大丈夫なので、最初に２回ほどパスワード入力させるところがありますが、そこ入力し終わったら全部エンターで。  
+ああ、エンターを５回ほど押してもらった後にIs the information correct?と聞かれるので、Yを入力して下さいな。  
+ちなみに、useraddコマンドでユーザを追加する方法もあるけど、ホームディレクトリが作られないのでこのやり方は紹介しません。  
 
-DBも作っちゃいます。
+postgresユーザに切り替えてDBも作っちゃいます。
 ```
  $ createdb dw2018db -O develop17
 ```
 dw2018dbのオーナーはdevelop17ユーザです。見たら分かりますね・・・。  
 
+DB自体は作成後、デフォではどこのユーザからもアクセスできてしまうというセキュリティゆっるゆるの状態です。  
+なので、権限を一旦全て削除します。  
+```
+ $ psql -c "revoke connect on database dw2018db from public"
+```
+dw2018dbに入ってもらってrevoke~publicを実行してもらってもいいのですがそんなん面倒臭いのでシェル上で。  
 
-とりあえずここでDB作成までの手順は終わりですが、postgreユーザから以外もdeveop17ユーザにログインできる方法がまだ曖昧なのでまとめきれてなかったりします。  
-どこのサイトか忘れてしまったけど書いてあったのは、
+
+全て権限を削除してしまいましたが、このままだとスーパユーザから以外のユーザで入ることができなくなってしまいます。  
+なので、　develop17ユーザのみの権限を許可しましょう！  
 ```
- $ sudo vi /etc/postgresql/9.4/main/pg_hba.conf
+ $ psql -c "grant connect on database dw2018db to develop17"
 ```
-でconfファイルを開き、86行目あたりに
-```
- local   all             develop17                               md5
-```
-を記述してrestartするやり方です。  
-ただ、これは試しましたがダメでした。  
-~~どうやったらいいんだろうね、教えてエロい人。~~
+
+ここで環境構築は終わりです。お疲れ様でした！
 
 ## 参考にしたサイト
 * [PostgreSQL : インストール](https://www.server-world.info/query?os=Ubuntu_16.04&p=postgresql)
 * [UbuntuでPostgreSQLをインストールからリモートアクセスまでの手順](http://qiita.com/ibara1454/items/40ce2d82926f48cf02bc)
+* [権限の削除](https://www.dbonline.jp/postgresql/role/index4.html)←┓
+* [権限の追加](https://www.dbonline.jp/postgresql/role/index3.html)←┻　cmdで作業してるが、とても分かりやすい説明だったので
