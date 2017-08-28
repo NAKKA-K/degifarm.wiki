@@ -30,3 +30,27 @@ pipコマンドに関しては、'python3.4'以上からは初期で入ってい
 最初の構成はこんな感じだ。  
 
 ![startproject直後のツリー構造](https://github.com/NAKKA-K/dw2018_server/wiki/images/django_start.JPG)
+
+
+## Start app
+前項でプロジェクトを作成した後はアプリを作成する必要がある。
+プロジェクトフォルダの中に移動して、
+
+    $ python manage.py startapp アプリ名
+
+とすれば、アプリ名と同じディレクトリが作成され、アプリのツリーが自動生成される。
+
+そして次に、作成したアプリをプロジェクトに登録する必要がある。
+[プロジェクト名/setting.py]の中身を書き換える。
+
+    INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'アプリ名', #追加した行
+    ]
+
+とすれば、アプリの登録が完了する。
